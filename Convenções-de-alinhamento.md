@@ -1,5 +1,5 @@
 CRITÉRIOS OU CONVENÇÕES DE ALINHAMENTO EM DISCUSSÃO PARA ALINHAMENTO DO GREGO ÀS TRADUÇÕES EM PORTUGUÊS
-
+(atualizadas até dezembro de 2018)
  
 i. O alinhamento pode ser realizado com uma quantidade desigual de palavras em quaisquer das duas línguas alinhadas. A ferramenta permite que anotador tome a decisão de quais palavras alinhar.
 
@@ -35,7 +35,7 @@ xvi. 	Em patronímicos, como ὁ Περικλέους, o filho de Péricles, é 
 
 xvii.   As preposições nas traduções em português, que forem exigidas pelos casos gregos em palavras que não são acompanhadas de preposições em grego, alinham-se juntamente com os termos gregos flexionados. Ex. Ἡρακλεῖ => para Hércules
 
-### Adições e atualizações feitas até dezembro de 2018 
+### Adições feitas em dezembro de 2018 
 
 * O artigo definido é alinhado com o substantivo que acompanha da tradução, ainda que o substantivo equivalente no grego seja anartro.
 
