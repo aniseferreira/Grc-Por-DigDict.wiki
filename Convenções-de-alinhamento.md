@@ -1,4 +1,4 @@
-CRITÉRIOS OU CONVENÇÕES DE ALINHAMENTO EM DISCUSSÃO PARA ALINHAMENTO DO GREGO ÀS TRADUÇÕES EM PORTUGUÊS
+### CRITÉRIOS OU CONVENÇÕES DE ALINHAMENTO EM DISCUSSÃO PARA ALINHAMENTO DO GREGO ÀS TRADUÇÕES EM PORTUGUÊS
 (atualizadas até dezembro de 2018)
  
 i. O alinhamento pode ser realizado com uma quantidade desigual de palavras em quaisquer das duas línguas alinhadas. A ferramenta permite que anotador tome a decisão de quais palavras alinhar.
