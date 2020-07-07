@@ -3,7 +3,6 @@ Os **Projetos Abertos em Clássicas Digitais**,  tem, por finalidade última, f
 Veja: [Convenções de alinhamento](https://github.com/aniseferreira/Grc-Por-DigDict/wiki/Conven%C3%A7%C3%B5es-de-alinhamento)
 
 Repositório em [https://github.com/aniseferreira/LetrasClassicasDigitais](https://github.com/aniseferreira/LetrasClassicasDigitais)
-
-[Teste de integração](https://aniseferreira.github.io/Grc-Por-DigDict/teste-integracao-treebank-alpheios1.html)
-
-https://github.com/aniseferreira/LetrasClassicasDigitais/blob/master/teste-integracao-treebank-alpheios1.html
+___________
+[Teste de integração alpheios-treebank](https://aniseferreira.github.io/Grc-Por-DigDict/teste-integracao-treebank-alpheios1.html)
+<!-- o link que funciona é o do site github.io --> 
