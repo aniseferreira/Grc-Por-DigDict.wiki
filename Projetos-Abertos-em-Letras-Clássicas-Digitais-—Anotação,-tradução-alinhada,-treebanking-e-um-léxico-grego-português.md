@@ -4,4 +4,4 @@ Veja: [Convenções de alinhamento](https://github.com/aniseferreira/Grc-Por-Dig
 
 Repositório em [https://github.com/aniseferreira/LetrasClassicasDigitais](https://github.com/aniseferreira/LetrasClassicasDigitais)
 
-[Teste de integração](https://github.com/aniseferreira/Grc-Por-DigDict/wiki/teste-integracao-treebank-alpheios1.html)
+[Teste de integração](https://github.com/aniseferreira/Grc-Por-DigDict/teste-integracao-treebank-alpheios1.html)
