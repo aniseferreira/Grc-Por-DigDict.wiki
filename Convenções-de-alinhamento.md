@@ -3,7 +3,7 @@
 
 *Ver as convenções atualizadas em:https://github.com/UgaritAlignment/Alignment-Gold-Standards*
 
-* e também em https://github.com/aniseferreira/LetrasClassicasDigitais/blob/master/alignment_conventions_portuguese.md *
+* *e também em https://aniseferreira.github.io/LetrasClassicasDigitais/alignment_conventions_portuguese.md*
  
 i. O alinhamento pode ser realizado com uma quantidade desigual de palavras em quaisquer das duas línguas alinhadas. A ferramenta permite que anotador tome a decisão de quais palavras alinhar.
 
